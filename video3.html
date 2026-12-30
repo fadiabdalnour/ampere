@@ -108,10 +108,28 @@ html,body { width:1080px; height:1920px; overflow:hidden; font-family:var(--font
 window.__timelines = window.__timelines || {};
 var tl = gsap.timeline({ paused: true });
 
-tl.set("#s1", { opacity: 0 }, 4);
-tl.set("#s2", { opacity: 1 }, 4);  tl.set("#s2", { opacity: 0 }, 14);
-tl.set("#s3", { opacity: 1 }, 14); tl.set("#s3", { opacity: 0 }, 19);
-tl.set("#s4", { opacity: 1 }, 19);
+// --- dynamic scene transitions: whip slide + scale + motion blur (overlapping crossfade) ---
+function tin(id, t, dir) {
+  tl.set(id, { opacity: 1 }, t);
+  tl.fromTo(id + " .sc",
+    { xPercent: dir * 11, scale: 1.07, autoAlpha: 0, filter: "blur(18px)" },
+    { xPercent: 0, scale: 1, autoAlpha: 1, filter: "blur(0px)", duration: 0.62, ease: "power3.out" }, t);
+}
+function tout(id, t, dir) {
+  tl.to(id + " .sc",
+    { xPercent: dir * -11, scale: 0.94, autoAlpha: 0, filter: "blur(16px)", duration: 0.5, ease: "power2.in" }, t);
+  tl.set(id, { opacity: 0 }, t + 0.5);
+}
+// reset state each loop
+tl.set("#s1", { opacity: 1 }, 0);
+tl.set(["#s2", "#s3", "#s4"], { opacity: 0 }, 0);
+tin("#s1", 0.0, 1);
+tout("#s1", 3.55, 1);
+tin("#s2", 3.8, -1);
+tout("#s2", 13.45, -1);
+tin("#s3", 13.7, 1);
+tout("#s3", 18.4, 1);
+tin("#s4", 18.7, -1);
 
 // S1
 tl.from("#s1-brand", { opacity: 0, scale: 0.7, duration: 0.8, ease: "back.out(1.5)" }, 0.3);
@@ -146,5 +164,6 @@ tl.to("#s4-wm", { scale: 1.03, duration: 1.3, ease: "sine.inOut", yoyo: true, re
 
 window.__timelines["main"] = tl;
 </script>
+
 </body>
 </html>

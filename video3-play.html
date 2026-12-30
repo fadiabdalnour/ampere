@@ -107,10 +107,28 @@ html,body { width:1080px; height:1920px; overflow:hidden; font-family:var(--font
 window.__timelines = window.__timelines || {};
 var tl = gsap.timeline({ repeat: -1, repeatDelay: 0.8 });
 
-tl.set("#s1", { opacity: 0 }, 4);
-tl.set("#s2", { opacity: 1 }, 4);  tl.set("#s2", { opacity: 0 }, 14);
-tl.set("#s3", { opacity: 1 }, 14); tl.set("#s3", { opacity: 0 }, 19);
-tl.set("#s4", { opacity: 1 }, 19);
+// --- dynamic scene transitions: whip slide + scale + motion blur (overlapping crossfade) ---
+function tin(id, t, dir) {
+  tl.set(id, { opacity: 1 }, t);
+  tl.fromTo(id + " .sc",
+    { xPercent: dir * 11, scale: 1.07, autoAlpha: 0, filter: "blur(18px)" },
+    { xPercent: 0, scale: 1, autoAlpha: 1, filter: "blur(0px)", duration: 0.62, ease: "power3.out" }, t);
+}
+function tout(id, t, dir) {
+  tl.to(id + " .sc",
+    { xPercent: dir * -11, scale: 0.94, autoAlpha: 0, filter: "blur(16px)", duration: 0.5, ease: "power2.in" }, t);
+  tl.set(id, { opacity: 0 }, t + 0.5);
+}
+// reset state each loop
+tl.set("#s1", { opacity: 1 }, 0);
+tl.set(["#s2", "#s3", "#s4"], { opacity: 0 }, 0);
+tin("#s1", 0.0, 1);
+tout("#s1", 3.55, 1);
+tin("#s2", 3.8, -1);
+tout("#s2", 13.45, -1);
+tin("#s3", 13.7, 1);
+tout("#s3", 18.4, 1);
+tin("#s4", 18.7, -1);
 
 // S1
 tl.from("#s1-brand", { opacity: 0, scale: 0.7, duration: 0.8, ease: "back.out(1.5)" }, 0.3);
@@ -144,6 +162,26 @@ tl.from("#s4-bio", { opacity: 0, duration: 0.5, ease: "power2.out" }, 20.9);
 tl.to("#s4-wm", { scale: 1.03, duration: 1.3, ease: "sine.inOut", yoyo: true, repeat: 1 }, 21.6);
 
 window.__timelines["main"] = tl;
+</script>
+<script>
+(function(){
+  var VOL={whoosh:.5,deepwhoosh:.55,boom:.7,rise:.6,pop:.5,notify:.6};
+  var AUD={}; Object.keys(VOL).forEach(function(n){ AUD[n]=new Audio('sfx/'+n+'.wav'); AUD[n].preload='auto'; });
+  var ready=false;
+  window.sfx=function(n){ if(!ready||!AUD[n]) return; try{ var a=AUD[n].cloneNode(); a.volume=VOL[n]; a.play().catch(function(){}); }catch(e){} };
+  var tl=window.__timelines&&window.__timelines['main']; if(!tl) return;
+  tl.call(window.sfx,['whoosh'],3.8); tl.call(window.sfx,['boom'],4.9);
+  tl.call(window.sfx,['rise'],9.0); tl.call(window.sfx,['boom'],9.7);
+  tl.call(window.sfx,['whoosh'],13.7); tl.call(window.sfx,['pop'],15.1); tl.call(window.sfx,['pop'],15.35);
+  tl.call(window.sfx,['deepwhoosh'],18.7); tl.call(window.sfx,['notify'],19.3);
+  var ov=document.createElement('div');
+  ov.style.cssText='position:fixed;inset:0;z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;background:rgba(0,17,31,.5);cursor:pointer;font-family:\'Ampere Arabic\',sans-serif';
+  ov.innerHTML='<div style="width:150px;height:150px;border-radius:50%;background:#FF9900;color:#001D35;display:flex;align-items:center;justify-content:center;font-size:72px">\u25B6</div><div style="color:#fff;font-weight:800;font-size:46px">\u0634\u063A\u0651\u0644 \u0645\u0639 \u0627\u0644\u0635\u0648\u062A</div>';
+  document.body.appendChild(ov);
+  ov.addEventListener('click',function(){ ready=true; ov.remove();
+    try{var w=AUD.whoosh.cloneNode();w.volume=0;w.play().catch(function(){});}catch(e){}
+    tl.time(0); tl.play(); });
+})();
 </script>
 </body>
 </html>
