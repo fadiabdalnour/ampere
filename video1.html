@@ -125,10 +125,9 @@ html,body { width:1080px; height:1920px; overflow:hidden; background:var(--bg); 
   <!-- S7 47-54 free + end -->
   <div class="scene clip" id="s7" data-start="47" data-duration="7" data-track-index="0" style="opacity:0;">
     <div class="scene-content">
-      <div class="sub" id="s7-l1">أول</div>
-      <div class="free" id="s7-free">٣ شهور مجاناً</div>
+      <div class="head" id="s7-free">حمّل الأمبير</div>
+      <div class="sub" id="s7-l1">التحميل من الرابط بالبايو</div>
       <div class="contact" id="s7-h">@ampere.sy</div>
-      <div class="foot" id="s7-u">fadiabdalnour.github.io/ampere</div>
     </div>
   </div>
 
@@ -189,11 +188,10 @@ tl.to(c, { v: 5.4, duration: 1.0, ease: "power2.out", onUpdate: function () { do
 tl.to("#s6-row", { y: -10, duration: 1.6, ease: "sine.inOut", yoyo: true, repeat: 1 }, 43.0);
 
 // S7
-tl.from("#s7-l1", { opacity: 0, y: 20, duration: 0.5, ease: "power2.out" }, 47.2);
-tl.from("#s7-free", { scale: 0.5, opacity: 0, duration: 0.7, ease: "back.out(1.6)" }, 47.5);
-tl.from("#s7-h", { opacity: 0, y: 24, duration: 0.5, ease: "power2.out" }, 48.3);
-tl.from("#s7-u", { opacity: 0, duration: 0.5, ease: "power2.out" }, 48.8);
-tl.to("#s7-free", { scale: 1.04, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: 1 }, 49.6);
+tl.from("#s7-free", { scale: 0.5, opacity: 0, duration: 0.7, ease: "back.out(1.6)" }, 47.4);
+tl.from("#s7-l1", { opacity: 0, y: 20, duration: 0.5, ease: "power2.out" }, 48.0);
+tl.from("#s7-h", { opacity: 0, y: 24, duration: 0.5, ease: "power2.out" }, 48.6);
+tl.to("#s7-free", { scale: 1.04, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: 1 }, 49.8);
 
 window.__timelines["main"] = tl;
 </script>
