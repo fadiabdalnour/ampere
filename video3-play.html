@@ -165,13 +165,15 @@ window.__timelines["main"] = tl;
 </script>
 <script>
 (function(){
-  var VOL={whoosh:.5,deepwhoosh:.55,boom:.7,rise:.6,pop:.5,notify:.6};
+  var VOL={whoosh:.5,deepwhoosh:.55,boom:.7,rise:.6,pop:.5,notify:.6,powerup:.55,hit:.3};
   var AUD={}; Object.keys(VOL).forEach(function(n){ AUD[n]=new Audio('sfx/'+n+'.wav'); AUD[n].preload='auto'; });
   var ready=false;
   window.sfx=function(n){ if(!ready||!AUD[n]) return; try{ var a=AUD[n].cloneNode(); a.volume=VOL[n]; a.play().catch(function(){}); }catch(e){} };
   var tl=window.__timelines&&window.__timelines['main']; if(!tl) return;
+  tl.call(window.sfx,['whoosh'],0.3);
+  tl.call(window.sfx,['hit'],4.3); tl.call(window.sfx,['hit'],4.55); tl.call(window.sfx,['hit'],4.8);
   tl.call(window.sfx,['whoosh'],3.8); tl.call(window.sfx,['boom'],4.9);
-  tl.call(window.sfx,['rise'],9.0); tl.call(window.sfx,['boom'],9.7);
+  tl.call(window.sfx,['rise'],9.0); tl.call(window.sfx,['powerup'],9.05); tl.call(window.sfx,['boom'],9.7);
   tl.call(window.sfx,['whoosh'],13.7); tl.call(window.sfx,['pop'],15.1); tl.call(window.sfx,['pop'],15.35);
   tl.call(window.sfx,['deepwhoosh'],18.7); tl.call(window.sfx,['notify'],19.3);
   var ov=document.createElement('div');
