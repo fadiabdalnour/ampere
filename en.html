@@ -96,6 +96,9 @@ html[lang=en] h1 { line-height: 1.2; }
 [data-inapp] .inapp, [data-os=ios] .noios { display: block; margin-top: 24px; padding: 16px 18px; border-radius: 12px; background: #ffffff17; }
 .inapp .btn { margin-top: 12px; }
 [data-os=ios] .get, [data-os=ios] .how, [data-os=ios] .again .btn { display: none; }
+.noios .iosh { font-size: 21px; font-weight: 800; margin: 0 0 6px; }
+.noios .iosopen { display: inline-flex; margin: 14px 0 2px; background: var(--sun); color: var(--hero); border-color: transparent; }
+.noios .iossteps { margin: 12px 0 0; padding-inline-start: 20px; display: grid; gap: 7px; font-size: 15px; line-height: 1.5; opacity: .92; }
 [data-os=ios] .stage { margin-top: 140px; }
 
 /* the phone stands in front of the logo's sun and gauge */
@@ -220,7 +223,16 @@ footer .small { font-size: 14px; color: var(--on-hero); max-width: 50em; }
         <p>If the file does not download here, open the page in Chrome and download it there.</p>
         <a class="btn" href="intent://fadiabdalnour.github.io/ampere/en.html#Intent;scheme=https;package=com.android.chrome;end">Open in Chrome</a>
       </div>
-      <p class="noios">There is no iPhone version right now. Ampere runs on Android phones and on Windows computers.</p>
+      <div class="noios">
+        <h2 class="iosh">On iPhone: add it to your Home Screen</h2>
+        <p>Ampere runs on iPhone from Safari — open it and add it to your Home Screen, and it works like any app.</p>
+        <a class="btn iosopen" href="app/">Open Ampere</a>
+        <ol class="iossteps">
+          <li>Open it in Safari, not inside the Facebook or Instagram browser.</li>
+          <li>Tap the Share button at the bottom (a square with an up arrow).</li>
+          <li>Choose “Add to Home Screen”.</li>
+        </ol>
+      </div>
       <div class="get">
         <a class="btn apk" href="https://github.com/fadiabdalnour/ampere/releases/latest/download/Ampere.apk" download="Ampere.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.500v11.500M6.800 10.200 12 15.400l5.200-5.200M4.500 20h15"/></svg><span><b>Download for Android</b><small>Version 4.4, 0.4 MB, Android 8+</small></span></a>
         <a class="btn exe" href="https://github.com/fadiabdalnour/ampere/releases/latest/download/Ampere.exe" download="Ampere.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 4.500h15a1 1 0 0 1 1 1V15a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1V5.500a1 1 0 0 1 1-1zM12 16v3.500M8 19.500h8"/></svg><span><b>For the computer</b><small>Windows 10 and 11, 17 MB, no setup</small></span></a>
@@ -311,7 +323,7 @@ footer .small { font-size: 14px; color: var(--on-hero); max-width: 50em; }
       <details><summary>Where does my password go?</summary><p>It stays on your device. The app talks to the WatchPower server directly, and we have no server in between, so we see neither your account nor your numbers.</p></details>
       <details><summary>Does it work when I am away from home?</summary><p>Yes, from anywhere with internet. The inverter must stay online through its WiFi plug.</p></details>
       <details><summary>Is it free?</summary><p>The first 3 months are free with everything open. After that the readings and history stay free; alerts, reports, weather and charging settings need an activation code. You ask for it on WhatsApp from inside the program.</p></details>
-<details><summary>Is there an iPhone version?</summary><p>No, not now. Ampere runs on Android phones and on Windows computers.</p></details>
+<details><summary>Is there an iPhone version?</summary><p>Yes. Ampere opens on iPhone from Safari: open the app, tap Share, then choose “Add to Home Screen” to get an icon like any app. Only background alerts are limited on iPhone — monitoring and everything else work.</p></details>
       <details><summary>How do I get a new version?</summary><p>Download it here and install it over the old one; your settings stay. Your version number is at the end of Settings.</p></details>
     </div>
   </section>

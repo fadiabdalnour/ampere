@@ -96,6 +96,9 @@ html[lang=en] h1 { line-height: 1.2; }
 [data-inapp] .inapp, [data-os=ios] .noios { display: block; margin-top: 24px; padding: 16px 18px; border-radius: 12px; background: #ffffff17; }
 .inapp .btn { margin-top: 12px; }
 [data-os=ios] .get, [data-os=ios] .how, [data-os=ios] .again .btn { display: none; }
+.noios .iosh { font-size: 21px; font-weight: 800; margin: 0 0 6px; }
+.noios .iosopen { display: inline-flex; margin: 14px 0 2px; background: var(--sun); color: var(--hero); border-color: transparent; }
+.noios .iossteps { margin: 12px 0 0; padding-inline-start: 20px; display: grid; gap: 7px; font-size: 15px; line-height: 1.5; opacity: .92; }
 [data-os=ios] .stage { margin-top: 140px; }
 
 /* the phone stands in front of the logo's sun and gauge */
@@ -220,7 +223,16 @@ footer .small { font-size: 14px; color: var(--on-hero); max-width: 50em; }
         <p>إذا ما نزل الملف من هون، افتح الصفحة بـ Chrome ونزّله من هنيك.</p>
         <a class="btn" href="intent://fadiabdalnour.github.io/ampere/#Intent;scheme=https;package=com.android.chrome;end">افتح بـ Chrome</a>
       </div>
-      <p class="noios">ما في نسخة آيفون هلق. الأمبير بيشتغل على موبايلات أندرويد وعلى كمبيوتر ويندوز.</p>
+      <div class="noios">
+        <h2 class="iosh">على الآيفون: ضيفها لشاشتك الرئيسية</h2>
+        <p>الأمبير بتشتغل على الآيفون من سفاري — افتحها وضيفها لشاشتك الرئيسية، فتصير متل أي تطبيق.</p>
+        <a class="btn iosopen" href="app/">افتح الأمبير</a>
+        <ol class="iossteps">
+          <li>افتحها بسفاري، مو من متصفّح فيسبوك أو إنستغرام.</li>
+          <li>اضغط زرّ المشاركة تحت (مربّع مع سهم لفوق).</li>
+          <li>اختَر «أضف إلى الشاشة الرئيسية».</li>
+        </ol>
+      </div>
       <div class="get">
         <a class="btn apk" href="https://github.com/fadiabdalnour/ampere/releases/latest/download/Ampere.apk" download="Ampere.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.500v11.500M6.800 10.200 12 15.400l5.200-5.200M4.500 20h15"/></svg><span><b>نزّل التطبيق للأندرويد</b><small>نسخة 4.4، 0.4 ميغا، أندرويد 8 وفوق</small></span></a>
         <a class="btn exe" href="https://github.com/fadiabdalnour/ampere/releases/latest/download/Ampere.exe" download="Ampere.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 4.500h15a1 1 0 0 1 1 1V15a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1V5.500a1 1 0 0 1 1-1zM12 16v3.500M8 19.500h8"/></svg><span><b>نسخة الكمبيوتر</b><small>ويندوز 10 و 11، 17 ميغا، بدون تنصيب</small></span></a>
@@ -311,7 +323,7 @@ footer .small { font-size: 14px; color: var(--on-hero); max-width: 50em; }
       <details><summary>وكلمة السر، وين بتروح؟</summary><p>بتضل على جهازك. التطبيق بيحكي مع سيرفر WatchPower مباشرة، وما إلنا سيرفر بالنص، يعني نحنا ما منشوف حسابك ولا أرقامك.</p></details>
       <details><summary>بيشتغل وأنا برا البيت؟</summary><p>إي، من أي مكان فيه إنترنت. بس الإنفرتر لازم يضل موصول عالإنترنت بقطعة الواي فاي تبعه.</p></details>
       <details><summary>البرنامج ببلاش؟</summary><p>أول 3 شهور ببلاش وكل شي مفتوح. بعدها القراءات والسجل بيضلوا شغّالين ببلاش، والتنبيهات والتقارير والطقس وإعدادات الشحن بدها كود تفعيل. بتطلبه بالواتساب من جوّا البرنامج.</p></details>
-<details><summary>في نسخة آيفون؟</summary><p>لا، ما في هلق. الأمبير بيشتغل على موبايلات أندرويد وعلى كمبيوتر ويندوز.</p></details>
+<details><summary>في نسخة آيفون؟</summary><p>إي. الأمبير بتفتح على الآيفون من سفاري: افتح التطبيق، اضغط زرّ المشاركة، واختَر «أضف إلى الشاشة الرئيسية» فتصير أيقونة متل أي تطبيق. بس التنبيهات وهي مسكّرة محدودة على الآيفون — المراقبة وكل شي تاني بيشتغل.</p></details>
       <details><summary>شلون باخد نسخة جديدة؟</summary><p>نزّلها من هون وثبّتها فوق القديمة، وكل إعداداتك بتضل. رقم نسختك مكتوب بآخر الإعدادات.</p></details>
     </div>
   </section>

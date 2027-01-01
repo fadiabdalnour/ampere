@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="الأمبير">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="meter.svg">
+<title>الأمبير</title>
+<script src="en.js"></script>
+<script src="look.js"></script>
+<link rel="preload" href="fonts/noto-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/noto-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="booting">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></g></symbol><symbol id="i-shop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11v9h16v-9M3 8l2-4h14l2 4M3 8a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0M10 20v-5h4v5"/></g></symbol><symbol id="i-chart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16"/><path d="m7 15 4-5 3 3 5-7"/></g></symbol><symbol id="i-bell" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 21h4"/></g></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></g></symbol><symbol id="i-gear" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></g></symbol><symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3 7 7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></g></symbol><symbol id="i-grid" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l4 18M15 3 5 21M9 3 5 21M15 3l4 18M4 8h16M6 13h12M8 8l9 5M16 8l-9 5"/></g></symbol><symbol id="i-battery" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="16" height="10" rx="2"/><path d="M22 10.5v3M7 10v4M10.5 10v4M14 10v4"/></g></symbol><symbol id="i-bolt" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.5 5 13.5h6l-1 8 8-11h-6z"/></g></symbol><symbol id="i-list" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></g></symbol><symbol id="i-plug" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/></g></symbol><symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6z"/></g></symbol><symbol id="i-leaf" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C4 10 10 5 20 4c0 10-5 16-13 14M5 20c2-5 5-8 9-10"/></g></symbol><symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></g></symbol><symbol id="i-plus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></g></symbol><symbol id="i-minus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></g></symbol><symbol id="i-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1-4 4-6 7.5-6s6.500 2 7.500 6"/></g></symbol><symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></g></symbol><symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.500 12S6 5.500 12 5.500 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12z"/><circle cx="12" cy="12" r="3"/></g></symbol><symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.300-4A8 8 0 1 1 8.200 19zM9 10.500h6M9 13.500h4"/></g></symbol><symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></g></symbol><symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.1"/></g></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.500-4L4 8.500M4 4v4.500h4.500M4 13a8 8 0 0 0 14.500 4l1.500-1.500M20 20v-4.500h-4.500"/></g></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5.500" width="16" height="15" rx="2.500"/><path d="M4 10h16M8.500 3v4M15.500 3v4"/></g></symbol><symbol id="i-warn" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2.500 20h19zM12 10v4M12 17v.01"/></g></symbol><symbol id="i-exit" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4H6a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h8M10 12h11M18 9l3 3-3 3"/></g></symbol><symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c4-4.4 6.5-7.9 6.5-11.3a6.5 6.5 0 0 0-13 0C5.5 13.1 8 16.6 12 21z"/><circle cx="12" cy="9.7" r="2.3"/></g></symbol></defs></svg>
+<!-- ================= SIGN IN ================= -->
+<div id="login" class="login" hidden>
+  <button type="button" class="l-lang" id="lLang" data-raw></button>
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMax slice">
+      <rect width="600" height="420" class="f-sky"/>
+      <g transform="translate(-42 -22)"><circle cx="452" cy="120" r="46" class="f-sun"/><path class="s-sun" d="M452 58V46M390 120h-12M526 120h-12M408 76l-9-9M496 76l9-9M408 164l-9 9M496 164l9 9"/></g>
+      <path d="M0 300 90 236l70 40 110-76 120 92 90-48 120 70v110H0z" class="f-hill"/><path d="M0 344q150-40 300-15t300-5v100H0z" class="f-ground"/>
+      <path d="M150 262h210v96H150z" class="f-wall"/><path d="M126 266 174 182h198l24 84z" class="f-roof"/>
+      <g class="f-panel"><path d="M182 192h54l-10 28h-60zM243 192h54l-3 28h-61zM304 192h54l5 28h-62zM162 227h61l-10 28h-67zM230 227h64l-3 28h-71zM301 227h62l5 28h-70z"/></g>
+      <rect x="232" y="298" width="36" height="60" rx="3" class="f-door"/><g class="lamp lit"><rect x="172" y="294" width="38" height="30" rx="3"/><rect x="292" y="294" width="42" height="30" rx="3"/></g>
+      <rect x="374" y="308" width="30" height="50" rx="6" class="f-ink"/><g class="f-ground"><rect x="380" y="343" width="18" height="8" rx="2"/><rect x="380" y="331" width="18" height="8" rx="2"/><rect x="380" y="319" width="18" height="8" rx="2" opacity=".35"/></g>
+    </svg>
+  </div>
+  <form id="loginForm" class="login-card">
+    <div class="login-brand"><h1><img src="logo.svg" alt="الأمبير" width="210" height="83"></h1><span class="tagline" dir="ltr">AMPERE • SOLAR MONITORING</span></div>
+    <div class="login-who"><b>ادخل بحساب WatchPower</b><p>نفس الاسم وكلمة السر اللي بتفتح فيهم تطبيق WatchPower. ما بدك تعمل حساب جديد.</p></div>
+    <label for="lUser">اسم المستخدم بـ WatchPower</label>
+    <div class="field"><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg><input id="lUser" name="user" autocomplete="username" autocapitalize="off" autocorrect="off" spellcheck="false" dir="ltr" required></div>
+    <label for="lPass">كلمة سر WatchPower</label>
+    <div class="field"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><input id="lPass" name="password" type="password" autocomplete="current-password" dir="ltr" required>
+      <button type="button" id="lEye" aria-label="بيّن كلمة السر"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg></button></div>
+    <label class="chk"><input type="checkbox" id="lKeep" checked> خلّيني داخل على هالجهاز</label>
+    <p class="login-err" id="lErr" role="alert" hidden></p>
+    <button class="btn big-btn" id="lBtn">دخول</button>
+    <details class="login-help"><summary>شو هو حساب WatchPower؟</summary>
+      <p>هو الحساب اللي انعمل وقت انربط إنفرترك بالإنترنت. إذا ما بتعرفه، اسأل اللي ركّبلك الإنفرتر.</p>
+      <p><b>ما عندك حساب؟</b> اعمله من تطبيق WatchPower نفسه، وضيف إنفرترك عليه، وبعدها ارجع لهون.</p>
+      <p><b>نسيت كلمة السر؟</b> غيّرها من تطبيق WatchPower. نحنا ما فينا نشوفها ولا نغيّرها.</p></details>
+    <div class="login-alt"><button type="button" id="lDemo">جرّب بدون حساب</button><button type="button" id="lUsb" hidden>إنفرتر موصول بكبل USB</button></div>
+    <p class="by"><span>تطوير المهندس فادي عبد النور</span><span>سوريا - حلب</span><a href="https://wa.me/963944407315"><bdi dir="ltr">+963944407315</bdi></a></p>
+  </form>
+</div>
+
+<div id="setup" class="setup" role="dialog" aria-modal="true" aria-labelledby="setT" hidden></div>
+
+<div id="appRoot">
+<header class="top">
+  <div class="brand"><img src="logo.svg" alt="الأمبير" width="150" height="59"></div>
+  <select id="devPick" class="dev-pick" aria-label="اختار الإنفرتر" hidden></select>
+  <div class="status" id="status"><span class="dot"></span><span id="statusText">جاري الاتصال…</span></div>
+  <div class="mode" id="modeBadge">—</div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <button data-tab="home" class="active"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg>الرئيسية</button>
+  <button data-tab="control"><svg class="ic" aria-hidden="true"><use href="#i-bolt"/></svg>الشحن</button>
+  <button data-tab="fleet" id="fleetTabBtn" hidden><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg>أجهزتي</button>
+  <button data-tab="charts"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg>السجل</button>
+  <button data-tab="alerts"><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg>التنبيهات<b id="alertCount" hidden></b></button>
+  <button data-tab="settings"><svg class="ic" aria-hidden="true"><use href="#i-gear"/></svg>الإعدادات</button>
+</nav>
+
+<main>
+<!-- ================= FLEET (all inverters) ================= -->
+<section id="tab-fleet" class="tab">
+  <div class="fleet-head">
+    <div class="fleet-stats" id="fleetStats"></div>
+    <div class="fleet-tools">
+      <input type="search" id="fleetSearch" placeholder="دوّر على زبون…" aria-label="بحث">
+      <div class="seg" id="fleetFilter">
+        <button data-f="all" class="on">الكل</button>
+        <button data-f="battery">على البطارية</button>
+        <button data-f="problem">فيها مشكلة</button>
+      </div>
+    </div>
+  </div>
+  <div class="fleet" id="fleetList"><p class="muted">عم جيب أجهزتك…</p></div>
+  <p class="hint" id="fleetNote"></p>
+</section>
+
+<!-- ================= HOME ================= -->
+<section id="tab-home" class="tab active">
+  <div id="warnStrip" class="warn-strip" hidden></div>
+  <div id="connNote" class="conn" role="status" hidden><svg class="ic" aria-hidden="true"><use href="#i-warn"/></svg><div><b id="connT"></b><p id="connP"></p></div><button class="btn" id="connRetry">إعادة المحاولة</button></div>
+  <div id="acBar" class="conn ac-bar" role="status" hidden><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><div><b id="acBarT"></b><p id="acBarP"></p></div><button type="button" class="btn to-activate">فعّل البرنامج</button></div>
+  <div class="grid-home">
+    <div class="card flow-card">
+      <svg id="flow" viewBox="0 0 420 402" role="img" aria-label="مخطط تدفق الطاقة"></svg>
+    </div>
+    <div class="hero">
+      <h2>الاستهلاك الآن</h2>
+      <div class="hero-v"><span id="heroV">—</span><small id="heroS"></small></div>
+      <p class="hero-t" id="heroT">جاري الاتصال…</p>
+      <button type="button" class="now-btn" id="nowBtn" hidden><svg id="nowRing" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14"/><circle class="go" cx="16" cy="16" r="14"/><use href="#i-refresh" x="7" y="7" width="18" height="18"/></svg><span id="nowTxt">اقرأ هلق</span></button>
+      <p class="now-note" id="nowEvery" hidden></p>
+      <p class="now-note" id="nowNote" role="status" hidden>ما قدرنا نسأل الإنفرتر هلق. هي آخر قراءة وصلتنا.</p>
+      <div class="hero-src" id="heroSrc" hidden><p>من وين عم تجي الكهرباء (تقريباً)</p><div class="mix" id="mixBar"></div><div class="mix-l" id="mixLeg"></div></div>
+    </div>
+    <div class="card batt-card">
+      <h2>البطارية</h2>
+      <div class="batt-wrap">
+        <svg id="socRing" viewBox="0 0 200 200" width="180" height="180"></svg>
+        <div class="batt-info">
+          <div class="big" id="battW">—</div>
+          <div class="big2" id="battW2"></div>
+          <div class="sub" id="battState">—</div>
+          <div class="eta" id="battEta"></div>
+          <div class="kv"><span>الجهد</span><b id="battV">—</b></div>
+          <div class="kv"><span>التيار</span><b id="battA">—</b></div>
+        </div>
+      </div>
+    </div>
+    <div class="card s-card home-faults"><button type="button" class="s-row s-link to-faults" id="homeFaults"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-warn"/></svg></span><span class="c-txt"><b>الأعطال وحلولها</b><small>كل رموز الإنفرتر، شو معناها وشو تعمل</small></span><i class="arr"></i></button></div>
+  </div>
+
+  <h3 class="section">اليوم</h3>
+  <div class="tiles" id="tiles"></div>
+
+  <div class="card bill wx" id="wx" hidden></div>
+
+  <div class="card bill" id="sun"></div>
+
+  <div class="card bill" id="bill" hidden></div>
+
+  <button class="btn ghost more" id="moreBtn">العدادات وكل القراءات</button>
+  <div class="gauges" id="gauges"></div>
+  <details class="card raw">
+    <summary>كل القراءات</summary>
+    <table id="rawTable"></table>
+  </details>
+</section>
+
+<!-- ================= CHARTS ================= -->
+<section id="tab-charts" class="tab">
+  <div class="filters">
+    <div class="seg" id="rangeSeg">
+      <button data-range="today" class="on">اليوم</button>
+      <button data-range="yesterday">أمس</button>
+      <button data-range="24">آخر 24 ساعة</button>
+      <button data-range="168">أسبوع</button>
+    </div>
+    <div class="seg" id="unitSeg">
+      <button data-unit="A" class="on">أمبير</button>
+      <button data-unit="W">واط</button>
+    </div>
+    <input type="hidden" id="datePick">
+    <label class="chk"><input type="checkbox" id="showTables"> عرض كجدول</label>
+  </div>
+
+  <div class="card chart-card">
+    <h2 id="powerTitle">القدرة (أمبير)</h2>
+    <div class="legend" id="powerLegend"></div>
+    <div class="chart" id="powerChart"></div>
+    <div class="table-view" id="powerTable" hidden></div>
+  </div>
+  <div class="card chart-card">
+    <h2>شحن البطارية (%)</h2>
+    <div class="chart short" id="socChart"></div>
+    <div class="table-view" id="socTable" hidden></div>
+  </div>
+  <div class="card chart-card">
+    <h2 id="dailyTitle">الطاقة اليومية (kWh)، آخر 30 يوم</h2>
+    <div class="legend" id="dailyLegend"></div>
+    <div class="chart" id="dailyChart"></div>
+    <div class="table-view" id="dailyTable" hidden></div>
+  </div>
+  <div class="tiles" id="monthTiles"></div>
+  <div data-lock="التقرير الشهري"></div>
+  <div class="card s-card mr-card">
+    <h2 class="s-head"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg></span>التقرير الشهري</h2>
+    <div class="s-row"><span class="c-txt"><b>الشهر</b></span><select id="mrMonth" aria-label="الشهر"></select></div>
+    <label class="s-row"><span class="c-txt"><b id="mrNameT">اسم الزبون</b><small>بينكتب فوق بالتقرير</small></span><input id="mrName" maxlength="60" autocomplete="off"></label>
+    <div class="s-row"><span class="c-txt"><small>صفحتين فيهن الإنتاج والصرف والتوفير، بتحفظهن PDF أو بتطبعهن.</small></span><button class="btn" id="mrOpen">افتح التقرير</button></div>
+  </div>
+</section>
+
+<!-- ================= ALERTS ================= -->
+<section id="tab-alerts" class="tab">
+  <div class="page-head"><h1>التنبيهات</h1></div>
+  <div data-lock="التنبيهات واقفة"></div>
+  <div class="card s-card"><button type="button" class="s-row s-link to-faults" id="toFaults"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-warn"/></svg></span><span class="c-txt"><b>الأعطال وحلولها</b><small>كل رموز الإنفرتر، شو معناها وشو تعمل</small></span><i class="arr"></i></button></div>
+  <div class="alerts-grid">
+    <div class="card s-card a-note" id="noteCard">
+      <div class="s-row"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg></span><span class="c-txt"><b id="noteTitle">الإشعارات</b><small id="noteHint">بتوصلك والصفحة مفتوحة بالمتصفح.</small></span>
+        <button class="btn" id="notifyBtn">تفعيل</button></div>
+      <div class="s-row" id="noteBattRow" hidden><span class="c-txt"><b>الشغل بالخلفية</b><small>اسمح فيه ليوصل الإشعار بوقتو</small></span><button class="btn" id="noteBatt">اسمح</button></div>
+      <div class="s-row" id="noteTestRow" hidden><span class="c-txt"><b>جرّب إشعار</b><small>اضغط وسكّر التطبيق، وبيوصلك خلال نص دقيقة</small></span><button class="btn ghost" id="noteTest">جرّب</button></div>
+    </div>
+    <div class="card a-list">
+      <div class="row-between"><h2>آخر التنبيهات</h2><button class="btn ghost" id="ackBtn" hidden>تعليم الكل مقروء</button></div>
+      <ul class="events" id="events"></ul>
+      <button class="btn ghost more" id="evMore" hidden></button>
+    </div>
+    <div class="card s-card a-report">
+      <h2 class="s-head"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></span>الملخص اليومي<input type="checkbox" class="sw" role="switch" id="repOn" aria-label="الملخص اليومي"></h2>
+      <div class="s-row" id="repHourRow"><span class="c-txt"><b>وقت الإرسال</b><small>إشعار واحد كل يوم المسا</small></span>
+        <select id="repHour" aria-label="وقت الإرسال"><option value="18">6 المسا</option><option value="19">7 المسا</option><option value="20">8 المسا</option><option value="21">9 المسا</option><option value="22">10 المسا</option></select></div>
+      <div class="s-row"><span class="c-txt"><b>اليوم لحد هلق</b><small id="repNow">عم نحسب…</small></span></div>
+    </div>
+    <div class="card s-card a-sun" id="sunCard">
+      <h2 class="s-head"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg></span>شمس بكرة<input type="checkbox" class="sw" role="switch" id="sunOn" aria-label="شمس بكرة"></h2>
+      <div class="s-row sun-set"><span class="c-txt"><b>وقت الإشعار</b><small>بيوصلك المسا، وبس إذا بكرة شمسها قليلة</small></span>
+        <select id="sunHour" aria-label="وقت الإشعار"><option value="17">5 المسا</option><option value="18">6 المسا</option><option value="19">7 المسا</option><option value="20">8 المسا</option><option value="21">9 المسا</option></select></div>
+      <div class="s-row sun-set"><span class="c-txt"><b>إذا الشمس أقل من</b></span>
+        <select id="sunLess" aria-label="إذا الشمس أقل من"><option value="2">ساعتين</option><option value="3">3 ساعات</option><option value="4">4 ساعات</option><option value="5">5 ساعات</option><option value="6">6 ساعات</option></select></div>
+      <div class="s-row"><span class="c-txt"><b>بكرة</b><small id="sunNow"></small></span><button type="button" class="btn ghost" id="sunPlace" hidden>حدّد المكان</button></div>
+    </div>
+    <div class="a-rules" id="rules"></div>
+  </div>
+</section>
+
+<!-- ================= FAULTS ================= -->
+<section id="tab-faults" class="tab">
+  <div class="page-head"><h1>الأعطال وحلولها</h1><button type="button" class="btn ghost" id="faultBack">رجوع</button></div>
+  <div class="card s-card f-help"><a class="s-row s-link" id="faultHelp" data-help="" href="https://wa.me/963944407315" rel="noopener"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></span><span class="c-txt"><b>بدك مساعدة بعطل؟</b><small>احكي مع المهندس فادي بالواتساب</small></span><i class="arr"></i></a></div>
+  <input type="search" id="faultQ" placeholder="اكتب الرمز متل F02، أو كلمة متل بطارية" aria-label="بحث" autocomplete="off">
+  <div class="chips" id="faultPick"></div>
+  <div id="faultList"></div>
+  <p class="hint">لإنفرترات Voltronic وAxpert. الرموز من كتيّبات الشركة، ومعها نصايح عامة. إذا كتيّب جهازك بيقول شي تاني، امشي عليه.</p>
+  <p class="hint">لا تفتح الإنفرتر بنفسك: جوّاته كهربا خطيرة حتى بعد ما ينطفي.</p>
+</section>
+
+<!-- ================= CONTROL ================= -->
+<section id="tab-control" class="tab">
+  <div class="page-head"><div><h1>الشحن والتحكم</h1><p><b id="ctrlDev"></b> <span id="ctrlHint"></span></p></div>
+    <button class="icon-btn" id="ctrlRefresh" aria-label="اقرأ القيم من جديد" title="اقرأ القيم من جديد" hidden><svg class="ic" aria-hidden="true"><use href="#i-refresh"/></svg></button></div>
+  <div data-lock="الشحن والتحكم"></div>
+  <div id="ctrlBody"></div>
+</section>
+
+<!-- ================= ACTIVATION ================= -->
+<section id="tab-activate" class="tab">
+  <div class="page-head"><h1>التفعيل</h1><button type="button" class="btn ghost" id="acBack">رجوع</button></div>
+  <div class="card ac-now"><b id="acT"></b><p id="acP"></p></div>
+  <div class="card s-card">
+    <h2 class="s-head"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span>اطلب الكود</h2>
+    <div class="s-row"><span class="c-txt"><small>رقم الإنفرتر</small><b><bdi dir="ltr" id="acSn" data-raw></bdi></b></span><button type="button" class="btn ghost" id="acCopy">انسخ</button></div>
+    <div class="s-row block"><p class="hint">بيفتح الواتساب، ورسالتك مكتوبة وفيها رقم الإنفرتر. إنت بس اكبس إرسال.</p>
+      <a class="btn ac-wide" id="acAsk" rel="noopener">اطلب الكود بالواتساب</a><a class="btn ghost ac-wide" id="acAll" rel="noopener" hidden></a></div>
+    <a class="s-row s-link" href="https://wa.me/963944407315"><span class="c-txt"><b><bdi dir="ltr">+963944407315</bdi></b><small>المهندس فادي عبد النور</small></span><i class="arr"></i></a>
+  </div>
+  <div class="card s-card">
+    <h2 class="s-head"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>حط الكود</h2>
+    <div class="s-row block"><label class="s-field" for="acCode">انسخ رسالة الكود كلها والصقها هون</label>
+      <textarea id="acCode" rows="4" dir="ltr" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-raw></textarea>
+      <p class="login-err" id="acErr" role="alert" hidden></p>
+      <button type="button" class="btn ac-wide" id="acGo">فعّل</button></div>
+  </div>
+  <p class="hint">الكود لإنفرتر واحد، وبيشتغل على كل موبايلاتك وكمبيوتراتك.</p>
+</section>
+
+<!-- ================= SETTINGS ================= -->
+<section id="tab-settings" class="tab">
+  <div class="page-head"><h1>الإعدادات</h1></div>
+  <form id="cfgForm" class="settings">
+    <div class="card s-card s-acct">
+      <div class="s-row"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg></span><span class="c-txt"><b id="acctName"></b><small id="acctKind"></small></span>
+        <button type="button" class="btn ghost" id="logoutBtn">تسجيل خروج</button></div>
+      <button type="button" class="s-row s-link to-faults" id="setFaults"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-warn"/></svg></span><span class="c-txt"><b>الأعطال وحلولها</b><small>كل رموز الإنفرتر، شو معناها وشو تعمل</small></span><i class="arr"></i></button>
+      <button type="button" class="s-row s-link" id="toAlerts"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg></span><span class="c-txt"><b>الإشعارات وقواعد التنبيه</b><small>إيمتى ينبّهك البرنامج</small></span><i class="arr"></i></button>
+      <button type="button" class="s-row s-link" id="toSetup"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg></span><span class="c-txt"><b>أسئلة البداية</b><small>البطارية والألواح والعدّاد</small></span><i class="arr"></i></button>
+    </div>
+
+    <div class="card s-card">
+      <h2 class="s-head"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg></span>طريقة العرض</h2>
+      <div class="s-row block"><span class="c-txt"><b>المظهر</b></span>
+        <div class="seg wide" id="themePick"><button type="button" data-v="light">فاتح</button><button type="button" data-v="dark">ليلي</button><button type="button" data-v="auto">حسب الجهاز</button></div></div>
+      <div class="s-row"><span class="c-txt"><b>اللغة</b></span>
+        <div class="seg" id="langPick" data-raw><button type="button" data-v="ar" lang="ar">العربية</button><button type="button" data-v="en" lang="en">English</button></div></div>
+      <div class="s-row block" id="everyRow" hidden><span class="c-txt"><b>تجديد الأرقام كل</b><small>على الرئيسية، من الإنفرتر مباشرة</small></span>
+        <div class="seg wide" id="everyPick"><button type="button" data-v="10">10 ثواني</button><button type="button" data-v="30">30 ثانية</button><button type="button" data-v="60">60 ثانية</button></div></div>
+      <div class="s-row block"><span class="c-txt"><b>الرقم الكبير</b><small>الرقم التاني بيطلع صغير جنبو</small></span>
+        <input type="hidden" name="unit_main">
+        <div class="seg wide" id="unitPick"><button type="button" data-u="A">أمبير</button><button type="button" data-u="W">واط</button></div>
+        <p class="hint">الأمبير محسوب على جهد الخرج (حوالي 230 فولت)، متل أمبيرات المولدة. تيار البطارية بينعرض متل ما هو (DC).</p></div>
+    </div>
+
+    <div class="card s-card" id="srcBox">
+      <h2 class="s-head"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-plug"/></svg></span>مصدر البيانات</h2>
+      <div class="s-row block">
+        <div class="seg wide" id="srcSeg">
+          <button type="button" data-src="cloud">سحابة WatchPower</button>
+          <button type="button" data-src="direct">كبل USB / RS232</button>
+        </div>
+        <div class="src-opts" data-for="cloud"><p class="hint">الـ WiFi Plug بيرفع كل 5 دقايق تقريباً. والرئيسية وهي مفتوحة بتسأل الإنفرتر مباشرة.</p></div>
+        <div class="src-opts" data-for="direct">
+          <p class="hint">وصّل كبل من الإنفرتر للكمبيوتر اللي شغّال عليه البرنامج. قراءة كل 5 ثواني. سكّر WatchPower أول لأنه بيحجز المنفذ.</p>
+          <label class="s-field">المنفذ<input name="direct_port" placeholder="USB أو COM3" dir="ltr"></label>
+        </div>
+      </div>
+    </div>
+
+    <p class="s-site" id="siteName" hidden></p>
+    <div class="card s-card">
+      <h2 class="s-head"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-battery"/></svg></span>البطارية</h2>
+      <label class="s-row"><span class="c-txt"><b>الماركة</b></span><span class="num"><input name="battery_brand" maxlength="24" autocomplete="off"></span></label>
+      <label class="s-row"><span class="c-txt"><b>سعة البطارية</b><small>من لصاقة البطارية. لبطاريات بالتوازي اجمعهن.</small></span><span class="num"><input name="battery_ah" type="number" inputmode="decimal" step="1"><i>Ah</i></span></label>
+      <div class="s-row"><span class="c-txt"><b>نظام البطارية (فولت)</b><small id="ratV"></small></span><input type="hidden" name="battery_v">
+        <div class="seg" id="voltPick" dir="ltr"><button type="button" data-v="12">12</button><button type="button" data-v="24">24</button><button type="button" data-v="48">48</button></div></div>
+      <label class="s-row"><span class="c-txt"><b>أقل شحن مسموح</b><small>منحسب عليه قديش بتكفي البطارية</small></span><span class="num"><input name="battery_min_soc" type="number" inputmode="decimal" step="1" min="0" max="100"><i>%</i></span></label>
+    </div>
+
+    <div class="card s-card">
+      <h2 class="s-head"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg></span>الألواح والإنفرتر</h2>
+      <label class="s-row"><span class="c-txt"><b>عدد الألواح</b><small id="panSum"></small></span><span class="num"><input name="panel_n" type="number" inputmode="numeric" step="1" min="0"><i>لوح</i></span></label>
+      <label class="s-row"><span class="c-txt"><b>قدرة اللوح الواحد</b><small>مكتوبة على ضهر اللوح</small></span><span class="num"><input name="panel_w" type="number" inputmode="decimal" step="any" min="0"><i>واط</i></span></label>
+      <label class="s-row"><span class="c-txt"><b>قدرة الإنفرتر</b><small id="ratW"></small></span><span class="num"><input name="inverter_w" type="number" inputmode="decimal" step="any"><i>واط</i></span></label>
+    </div>
+
+    <div class="card s-card">
+      <h2 class="s-head"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg></span>التوفير</h2>
+      <div class="s-row"><span class="c-txt"><b>نوع العدّاد</b></span><input type="hidden" name="user_type">
+        <div class="seg" id="typePick"><button type="button" data-v="home">منزلي</button><button type="button" data-v="shop">تجاري</button></div></div>
+      <label class="s-row home-only"><span class="c-txt"><b>سعر الشريحة الأولى</b><small>الكيلوواط الأرخص</small></span><span class="num"><input name="price_low" type="number" inputmode="decimal" step="any"></span></label>
+      <label class="s-row home-only"><span class="c-txt"><b>حد الشريحة الأولى</b><small>بكل فاتورة شهرين</small></span><span class="num"><input name="tier_kwh" type="number" inputmode="decimal" step="any"><i>kWh</i></span></label>
+      <label class="s-row"><span class="c-txt"><b>سعر الكيلوواط</b><small id="priceNote">من الشبكة أو المولدة</small></span><span class="num"><input name="price_per_kwh" type="number" inputmode="decimal" step="any"></span></label>
+      <label class="s-row"><span class="c-txt"><b>العملة</b></span><span class="num"><input name="currency" placeholder="ل.س / $"></span></label>
+    </div>
+
+    <div class="card s-card" id="tgBox">
+      <h2 class="s-head"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg></span>تنبيهات تيليغرام (اختياري)</h2>
+      <div class="s-row block">
+        <p class="hint">اعمل بوت من <bdi dir="ltr">@BotFather</bdi> وحط التوكن، وابعتلو رسالة، وجيب رقم المحادثة من <bdi dir="ltr">@userinfobot</bdi>.</p>
+        <label class="s-field">توكن البوت<input name="telegram_token" type="password" autocomplete="off" dir="ltr"></label>
+        <label class="s-field">رقم المحادثة<input name="telegram_chat_id" dir="ltr"></label>
+        <button class="btn ghost" type="button" id="tgTest">إرسال تجربة لتيليغرام</button>
+      </div>
+    </div>
+
+    <div class="card s-card" id="about">
+      <button type="button" class="s-row s-link to-activate" id="toActivate" hidden><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg></span><span class="c-txt"><b>التفعيل</b><small id="acRow"></small></span><i class="arr"></i></button>
+      <div class="s-row"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg></span><span class="c-txt"><b>المهندس فادي عبد النور</b><small>تطوير البرنامج</small></span></div>
+      <a class="s-row s-link" href="https://wa.me/963944407315"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></span><span class="c-txt"><b><bdi dir="ltr">+963944407315</bdi></b><small>واتساب، سوريا - حلب</small></span><i class="arr"></i></a>
+      <div class="s-row"><span class="oi"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg></span><span class="c-txt"><b>رقم النسخة</b></span><bdi dir="ltr" id="appVer">4.4</bdi></div>
+    </div>
+
+    <div class="save-bar" id="saveBar" hidden><b>ما انحفظ لسا</b><button type="button" class="btn ghost" id="cfgUndo">تراجع</button><button class="btn" type="submit">حفظ</button></div>
+  </form>
+</section>
+</main>
+</div>
+
+<div id="report" class="report" hidden>
+  <div class="rp-bar"><button class="btn ghost" id="rpBack">رجوع</button><button class="btn" id="rpSave" disabled>حفظ PDF أو طباعة</button></div>
+  <div id="rpPages"></div>
+</div>
+<div id="tooltip" class="tooltip" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<dialog id="confirmDlg">
+  <form method="dialog">
+    <h2 id="cfTitle"></h2><p class="cf-dev" id="cfDev"></p>
+    <div class="cf-change"><span id="cfFrom"></span><i class="arr"></i><b id="cfTo"></b></div>
+    <p class="hint" id="cfNote"></p>
+    <div class="actions"><button value="ok" class="btn" id="cfOk">طبّق</button><button value="no" class="btn ghost">إلغاء</button></div>
+  </form>
+</dialog>
+
+<script src="money.js"></script>
+<script src="battery.js"></script>
+<script src="faults.js"></script>
+<script src="license.js"></script>
+<script src="web-native.js"></script>
+<script src="local.js"></script>
+<script src="charts.js"></script>
+<script src="ui.js"></script>
+<script src="control.js"></script>
+<script src="report.js"></script>
+<script src="setup.js"></script>
+<script src="faultpage.js"></script>
+<script src="weather.js"></script>
+<script src="activate.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
