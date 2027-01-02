@@ -36,10 +36,11 @@ html,body { width:1080px; height:1350px; overflow:hidden; font-family:"Ampere Ar
 <div id="c0" class="card"><div class="tx">إنفرترك…</div></div><div id="c1" class="card"><div class="tx">شو عم يعمل هلّأ؟</div></div><div id="c2" class="card"><div class="num">2.4<span>A</span></div><div class="nsub">الاستهلاك الآن</div></div><div id="c3" class="card or"><div class="tx">بطاريتك؟</div></div><div id="c4" class="card"><div class="num">100٪</div><div class="nsub">مشحونة</div></div><div id="c5" class="card"><div class="tx">الشمس؟</div></div><div id="c6" class="card or"><div class="num">100٪</div><div class="nsub">عم تشحن</div></div><div id="c7" class="card"><div class="tx">الكهربا قطعت؟</div></div><div id="c8" class="card or"><div class="tx">وانت مرتاح</div></div><div id="c9" class="card"><div class="tx">كل شي…</div></div><div id="c10" class="card"><div class="tx">من موبايلك</div></div><div id="c11" class="card"><div class="tx ac">لحظة بلحظة</div></div><div id="c12" class="card"><div class="lg">الأ<span class="p">م</span>بير</div></div><div id="c13" class="card"><div class="cbrand">الأ<span class="p">م</span>بير</div><div class="ct1">نزّلو</div><div class="ct2" dir="ltr">@al.ampere</div><div class="ct3">الرابط بالبايو</div></div>
 <script>
 window.__SIZE = [1080, 1350];
-window.__SFX = [["hit", 0.3, 0.5], ["pop", 1.4, 0.5], ["boom", 2.5, 0.5], ["hit", 3.6, 0.5], ["boom", 4.7, 0.5], ["pop", 5.8, 0.5], ["boom", 6.9, 0.5], ["hit", 8.0, 0.5], ["powerup", 9.1, 0.5], ["pop", 10.2, 0.5], ["hit", 11.3, 0.5], ["pop", 12.4, 0.5], ["powerup", 13.5, 0.5], ["notify", 14.6, 0.5]];
+window.__SFX = [["hit", 0.3, 0.5], ["pop", 1.8, 0.5], ["boom", 3.3, 0.5], ["hit", 4.8, 0.5], ["boom", 6.3, 0.5], ["pop", 7.8, 0.5], ["boom", 9.3, 0.5], ["hit", 10.8, 0.5], ["powerup", 12.3, 0.5], ["pop", 13.8, 0.5], ["hit", 15.3, 0.5], ["pop", 16.8, 0.5], ["powerup", 18.3, 0.5], ["notify", 19.8, 0.5]];
 window.__SC = [{"ent": "punch"}, {"ent": "up"}, {"ent": "punch"}, {"ent": "left"}, {"ent": "punch"}, {"ent": "right"}, {"ent": "punch"}, {"ent": "flip"}, {"ent": "punch"}, {"ent": "up"}, {"ent": "left"}, {"ent": "right"}, {"ent": "punch"}, {"ent": "up"}];
-window.__BEAT = 1.1;
+window.__BEAT = 1.5;
 window.__BASE = 0.3;
+window.__TOTAL = 25.0;
 </script>
 <script>
 (function(){
@@ -64,8 +65,10 @@ window.__BASE = 0.3;
       tl.to(el, { opacity: 0, duration: 0.12, ease: "power1.in" }, t + B * 0.96);
     }
   });
-  // let the CTA breathe before the loop
-  tl.to("#c" + (SC.length - 1), { scale: 1.04, duration: 1.4, ease: "sine.inOut" }, BASE + SC.length * B);
+  // let the CTA breathe, padded so the whole video lasts exactly __TOTAL seconds
+  var lastIn = BASE + (SC.length - 1) * B;
+  var hold = Math.max(1.2, window.__TOTAL - lastIn);
+  tl.to("#c" + (SC.length - 1), { scale: 1.05, duration: hold, ease: "sine.inOut" }, lastIn);
   window.__timelines["main"] = tl;
 })();
 </script>
